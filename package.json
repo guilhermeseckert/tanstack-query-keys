@@ -52,12 +52,12 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.0",
-    "@changesets/changelog-github": "^0.7.0",
-    "@changesets/cli": "^2.31.0",
+    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/cli": "^3.0.0",
     "@tanstack/react-query": "^5.101.0",
     "@vitest/coverage-v8": "^4.1.8",
     "tsup": "^8.0.0",
-    "typescript": "^5.4.0",
+    "typescript": "^7.0.2",
     "vitest": "^4.1.8"
   },
   "keywords": [
